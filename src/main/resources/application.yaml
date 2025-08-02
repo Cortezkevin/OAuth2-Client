@@ -1,0 +1,54 @@
+# PARA LOGIN CON OPEN ID
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
+
+server:
+  port: 4000
+spring:
+  application:
+    name: client
+  #security:
+  #  oauth2:
+  #    client:
+  #      registration:
+  #        google-auth: # Nombre personalizado 'google-auth' a cambio de 'google'
+  #          provider: google # Especificar el proveedor si el nombre es personalizado
+  #          client-id: 345955841708-5ju5e8i4sbf50eag4r9mrp6ktbeldiam.apps.googleusercontent.com # Id de Cliente proporcionado por el proveedor
+  #          client-secret: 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 # Secreto de Cliente proporcionado por el proveedor
+
+
+#          my-oidc-client:
+ #           provider: my-oidc-provider
+ #           client-id: my-client-id
+ #           client-secret: my-client-secret
+ #           authorization-grant-type: authorization_code
+ #           scope: openid,profile
+#        provider:
+#          my-oidc-provider:
+#            issuer-uri: https://my-oidc-provider.com
+
+# PARA CLIENTE OAUTH2
+#spring:
+#  security:
+#    oauth2:
+#      client:
+#        registration:
+#          my-oauth2-client:
+#            provider: my-auth-server
+#            client-id: my-client-id
+#            client-secret: my-client-secret
+#            authorization-grant-type: authorization_code
+#            scope: message.read,message.write
+#        provider:
+#          my-auth-server:
+#            issuer-uri: https://my-auth-server.com
+
+google:
+  client-id: 345955841708-5ju5e8i4sbf50eag4r9mrp6ktbeldiam.apps.googleusercontent.com
+  client-secret: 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
+custom:
+  client-id: client
+  client-secret: secret
